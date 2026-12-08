@@ -37,6 +37,10 @@ Prices are placeholder test values and are not included here.
 
 ## Data model
 
+## Database tables
+
+![Tables in ZHAJJ_TRACKER](screenshots/tables_view.png)
+
 ![Data model](docs/images/hajj_umrah_data_model_relationships.png)
 
 Catalogue tables (package, package feature, package step) define each package once. Bookings copy the steps, so later changes to a package don't affect existing bookings.
